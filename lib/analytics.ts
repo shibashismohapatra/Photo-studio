@@ -2,6 +2,7 @@ export type AnalyticsEvent =
   | 'cta_directions_click'
   | 'cta_whatsapp_click'
   | 'cta_call_click'
+  | 'product_card_click'
 
 
 export function trackEvent(event: AnalyticsEvent, properties?: Record<string, any>) {
